@@ -33,6 +33,7 @@ This number should be:
 * 3 = Spectrum +3 bootable disk
 * 1 = Bootable PCW9512 disk
 * 255 = Bootable PCW8256 disk
- If this value matches (3 for the +3), the sector is loaded to address $FE00 and $FE10 is jumped to. 
-See the DOS BOOT section of https://worldofspectrum.org/ZXSpectrum128+3Manual/chapter8pt27.html for more information.
+
+If this value matches (3 for the +3), the sector is loaded to address $FE00 and $FE10 is jumped to. 
+See the DOS BOOT section of [https://worldofspectrum.org/ZXSpectrum128+3Manual/chapter8pt27.html Spectrum +3 manual on WOS]  for more information.
 
