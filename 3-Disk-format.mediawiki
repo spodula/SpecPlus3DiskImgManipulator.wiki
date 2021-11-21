@@ -88,14 +88,21 @@ See [https://sinclair.wiki.zxnet.co.uk/wiki/Spectrum_tape_interface#Header_block
 * 12-13  Param 1
 * 14-15  Param 2
 
+'''BASIC (Type 0):'''
+Param 1 = Auto-start Run line. 32768 = dont autorun
+Param 2 = Byte after the last basic line / start of Variables area 
 
-| Type     | Param 1           | Param 2            |
-| -------- | ----------------- | ------------------ |
-|BASIC     | Run line          | Start of Vars area |
-|Num array | **                | Unused             |    
-|Chr array | **                | Unused             |
-|CODE      | Default load addr | Unused             |
+'''Arrays (type 1,2):'''
+Param 1 = 1Y0XXXXX     where Y=1 for String array, 0 for numeric. and XXXXX is the character - 0x60
+EG, 
+* 0x94 = 10010100 = Numeric array, Variable J   
+* 0x98 = 10011000 = Numeric Array, Variable x
+* 0xC8 = 11011000 = String array, Variable x$
 
+As you can get the array type (Y) from the file type, and you have to specify a target variable for the +3 anyway, this is not a massive amount of use. 
 
+Param 2 = unused.
 
-
+'''CODE (type 3):'''
+param 1 = default load address
+param 2 = unused. 
