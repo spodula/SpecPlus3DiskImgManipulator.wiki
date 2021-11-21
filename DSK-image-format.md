@@ -23,17 +23,13 @@ There are two types, Normal and Extended
   	
 ### Extended:
 
-'  	00-16 "EXTENDED CPC DSK File\r\n"'
-'  	17-21 "Disk-Info\r\n"'
-'  	22-2f Name of the creator'
-'  	30    Number of tracks'
-'  	31    Number of sides'
-'  	32-33 Not used'
-'  	34-FF For each track, 
-'                 one byte representing MSB of track size, '
-'  		 Eg, of the track length is 4864 '
-'                 (0x1300 = 9 sectors of 512 bytes + 256 bytes for the track header)'
-'  			then the byte would be 13'
+* 00-16 "EXTENDED CPC DSK File\r\n"'
+* 17-21 "Disk-Info\r\n"'
+* 22-2f Name of the creator'
+* 30    Number of tracks'
+* 31    Number of sides'
+* 32-33 Not used'
+* 34-FF For each track, one byte representing MSB of track size,  Eg, of the track length is 4864  (0x1300 = 9 sectors of 512 bytes + 256 bytes for the track header) then the byte would be 13
 
 ### From $100 onwards is the track data:
 	For each track:
