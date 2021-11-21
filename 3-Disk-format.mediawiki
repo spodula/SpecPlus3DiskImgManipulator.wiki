@@ -88,26 +88,13 @@ See [https://sinclair.wiki.zxnet.co.uk/wiki/Spectrum_tape_interface#Header_block
 * 12-13  Param 1
 * 14-15  Param 2
 
-{!
-!Param 1
-!Param 2
-|-
-|BASIC
-|
-|
-|-
-|Num array
-|
-|
-|-
-|Chr array
-|
-|
-|- 
-|CODE
-|
-|
-|}
+
+| type     | Param 1           | Param 2            |
+| -------- | ----------------- | ------------------ |
+|BASIC     | Run line          | Start of Vars area |
+|Num array | **                | Unused             |    
+|Chr array | **                | Unused             |
+|CODE      | Default load addr | Unused             |
 
 
 
