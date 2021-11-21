@@ -4,7 +4,7 @@ The +3 disk format is a subset of the CPM format used in the Amstrad CPC compute
 The disks used in the Spectrum +3 are 40 track, 9 sectors per track, single sided. 
 With special formatting, other disk formats can be used. 
 
-BY default, the following is assumed for Spectrum +3 disks:
+By default, the following is assumed for Spectrum +3 disks:
 
 * First track is reserved for the boot sectors
 * Each CPM logical block is 2 sectors.
@@ -13,7 +13,7 @@ BY default, the following is assumed for Spectrum +3 disks:
 You can change these assumptions in the bootsector (T0 H0 S1). This is a feature of the Amstrad CPM implementation.  
 If the bootsector is left blank (All $e5), the defaults are used. 
 
-##Bootsector values: 
+## Bootsector values: 
 `
   00    0 = +3 format 1=CPC system, 2=CPC data, 3=PCW range 
   01    Sidedness: 0=single sided, 1=double sided (Alternative sides) 2=Double sidded (Successive sides)   
