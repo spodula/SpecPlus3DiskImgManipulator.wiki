@@ -14,6 +14,7 @@ You can change these assumptions in the bootsector (T0 H0 S1). This is a feature
 If the bootsector is left blank (All $e5), the defaults are used. 
 
 ##Bootsector values: 
+`
   00    0 = +3 format 1=CPC system, 2=CPC data, 3=PCW range 
   01    Sidedness: 0=single sided, 1=double sided (Alternative sides) 2=Double sidded (Successive sides)   
   02    Tracks per side
@@ -26,12 +27,12 @@ If the bootsector is left blank (All $e5), the defaults are used.
   09    Gap length(Format)
   0A-0E reserved
   0F    Checksum fiddle byte for bootable disks.
-   		
+`   		
   Note, for the checksum all the bytes in the bootsector are added together (Ignoring any carries).
   This number should be:  
-    * 3 = Spectrum +3 bootable disk
-    * 1 = Bootable PCW9512 disk
-    * 255 = Bootable PCW8256 disk
+* 3 = Spectrum +3 bootable disk
+* 1 = Bootable PCW9512 disk
+* 255 = Bootable PCW8256 disk
  If this value matches (3 for the +3), the sector is loaded to address $FE00 and $FE10 is jumped to. 
 See the DOS BOOT section of https://worldofspectrum.org/ZXSpectrum128+3Manual/chapter8pt27.html for more information.
 
