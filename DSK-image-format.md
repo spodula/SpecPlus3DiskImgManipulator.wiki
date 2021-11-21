@@ -13,13 +13,13 @@ The first 256 bytes are the "disk information block".
 There are two types, Normal and Extended
   
 ### Normal:
-'  	00-16 "MV - CPCEMU Disk-File\r\n"''
-'  	17-21 "Disk-Info\r\n"'
-'  	22-2f Name of the creator'
-'  	30    Number of tracks'
-'  	31    Number of sides'
-'  	32-33 Track size '
-'  	34-FF Unused'
+* 00-16 "MV - CPCEMU Disk-File\r\n"''
+* 17-21 "Disk-Info\r\n"'
+* 22-2f Name of the creator'
+* 30    Number of tracks'
+* 31    Number of sides'
+* 32-33 Track size '
+* 34-FF Unused'
   	
 ### Extended:
 
