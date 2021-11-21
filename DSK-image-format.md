@@ -43,17 +43,18 @@ There are two types, Normal and Extended
 	16    Gap#3 length
 	17    Filler byte
 
-  Next from 18 onward of the track info, is the sector list information.
-  Note that the sectors in the file are not necessarily consecutive (Indeed i have found they are mostly interleaved)  
-  This list is the same order as the data in the file
-  There are 8 bytes per record
-    00    Track (Equivalent to "C" parameter in the 765 FDC)
-    01    Side   (Equivalent to "H" parameter in the 765 FDC)
-    02    Sector ID (Equivalent to "R" parameter in the 765 FDC) (These are 1-9 for +3 disks, Others use $40-49 and $C0-C9)
-    03    Sector size  (Equivalent to "N" parameter in the 765 FDC) should be the same as #14 above
-    04    FDC status register 1 after reading
-    05    FDC status register 2 after reading
-    06-07 Actual data length of the sector in bytes
+Next from 18 onward of the track info, is the sector list information.
+Note that the sectors in the file are not necessarily consecutive (Indeed i have found they are mostly interleaved)  
+This list is the same order as the data in the file
+There are 8 bytes per record
+
+* 00    Track (Equivalent to "C" parameter in the 765 FDC)
+* 01    Side   (Equivalent to "H" parameter in the 765 FDC)
+* 02    Sector ID (Equivalent to "R" parameter in the 765 FDC) (These are 1-9 for +3 disks, Others use $40-49 and $C0-C9)
+* 03    Sector size  (Equivalent to "N" parameter in the 765 FDC) should be the same as #14 above
+* 04    FDC status register 1 after reading
+* 05    FDC status register 2 after reading
+* 06-07 Actual data length of the sector in bytes
 
 At the next $100 boundary, the actual data starts.
   this is just a stream of data for each sector in the same order and with the same size as the data above. 
