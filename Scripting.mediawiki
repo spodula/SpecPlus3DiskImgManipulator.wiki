@@ -109,9 +109,9 @@ Eg.
 ==attrib [file] [modifiers]==
 Set attributes on the given file.
 Attributes are 
-   *S (system) 
-   *A (Archive)
-   *R (Read only)
+   S (system) 
+   A (Archive)
+   R (Read only)
 Multiple seperate attributes are supported
 
 Eg.
@@ -124,7 +124,7 @@ Eg.
     cat
     cat *.bas
     cat all 
-    
+
 example output: 
  Directory of disk /home/graham/dev/disks/basic.dsk 
    
