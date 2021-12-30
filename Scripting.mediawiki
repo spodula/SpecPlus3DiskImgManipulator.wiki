@@ -19,6 +19,7 @@ Note that if a new disk is created or a disk is loaded by the script, this will 
 
 =Valid commands:=
 ==stop==
+Details where and when the script will stop. Used to allow or disallow errors from stopping the script. defaults to "stop never"
 
  stop - stop the script here. pretty useless
  stop on error- The script will stop if any errors occur
@@ -28,8 +29,8 @@ Note that if a new disk is created or a disk is loaded by the script, this will 
 Create a new disk to manipulate X is the disk type.
 Currently valid values: 
 
-	   0: CF/2 180k Disk (40 tracks 1 head 9 sectors) Spectrum +3/PCW type 3
-   	   1: CF/2 180k Disk (40 tracks 1 head 9 sectors) EXTENDED Spectrum +3/PCW type 3
+  0: CF/2 180k Disk (40 tracks 1 head 9 sectors) Spectrum +3/PCW type 3
+  1: CF/2 180k Disk (40 tracks 1 head 9 sectors) EXTENDED Spectrum +3/PCW type 3
 Eg, 
      newdisk 0
      	- Creates a normal spectrum +3 disk
