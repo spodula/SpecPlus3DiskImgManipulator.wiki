@@ -23,9 +23,10 @@ Note that if a new disk is created or a disk is loaded by the script, this will 
  stop on error- The script will stop if any errors occur
  stop never- The script will continue even if errors occur
    
-==newdisk [x]== 
+==newdisk [x]==
 Create a new disk to manipulate X is the disk type
 Currently valid values: 
+
 	   0: CF/2 180k Disk (40 tracks 1 head 9 sectors) Spectrum +3/PCW type 3
    	   1: CF/2 180k Disk (40 tracks 1 head 9 sectors) EXTENDED Spectrum +3/PCW type 3
 Eg, 
