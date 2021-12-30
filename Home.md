@@ -32,3 +32,5 @@ manipulate the disk without a script
 [[DSK image format]]
 
 [[3 Disk format]]
+
+[[Scripting]]
