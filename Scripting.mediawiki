@@ -21,9 +21,9 @@ Note that if a new disk is created or a disk is loaded by the script, this will 
 ==stop==
 Details where and when the script will stop. Used to allow or disallow errors from stopping the script. defaults to "stop never"
 
- stop - stop the script here. pretty useless
- stop on error- The script will stop if any errors occur
- stop never- The script will continue even if errors occur
+  stop - stop the script here. pretty useless
+  stop on error- The script will stop if any errors occur
+  stop never- The script will continue even if errors occur
    
 ==newdisk [x]==
 Create a new disk to manipulate X is the disk type.
@@ -42,7 +42,7 @@ Eg,
      load /home/bob/bobby.dsk
 ==save [filename]==
 save the current disk being manipulated
-  
+
 Eg,
      save /home/bob/bobby.dsk
 
