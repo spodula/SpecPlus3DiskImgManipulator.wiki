@@ -21,9 +21,9 @@ Note that if a new disk is created or a disk is loaded by the script, this will 
 ==stop==
 Details where and when the script will stop. Used to allow or disallow errors from stopping the script. defaults to "stop never"
 
-  stop - stop the script here. pretty useless
-  stop on error- The script will stop if any errors occur
-  stop never- The script will continue even if errors occur
+* stop - stop the script here. pretty useless
+* stop on error- The script will stop if any errors occur
+* stop never- The script will continue even if errors occur
    
 ==newdisk [x]==
 Create a new disk to manipulate X is the disk type.
@@ -49,7 +49,7 @@ Eg,
 ==addscr bw (int)|col] [filename]==
 Add an image as a screen$ file. Supports PNG, GIF, 
 Both modes of the GUI version are supported, Black and white has its intensity cutoff. The intensity cutoff in black and white mode ranges between 1 and 254. Wildcards are supported. 
-  	
+
 Eg.
   	addscr col /home/bob/Pictures/rainbow.gif
   	addscr bw 128 /home/bob/Pictures/rainbow.gif
@@ -57,7 +57,7 @@ Eg.
 
 ==addbasic [raw|text] [start line] filename==
 Add a file as a BASIC file, either pre-encoded or a text. [raw|text] determines if the file should be parsed (text) or is already encoded (raw). The start line should either be between 0 and 9999 or 32768 for no autostart. Wildcards are supported. 
-  	
+
 Eg.
   	addbasic text 10 /home/bob/test.bas
   	addbasic raw 32768 /home/bob/test.raw
@@ -65,34 +65,34 @@ Eg.
 
 ==addcode [startaddr] filename==
 Add a CODE file. startaddr is the default load address of the file. Must be between 0 and 65535. Wildcards are supported.
-  	
+
 Eg. 
   	addcode 32768 /home/bob/file.bin 
   	addcode 49152  /home/bob/*.dat 
 
 ==addnumericarray  filename==
 Add a given csv file as a numeric array. Wildcards are supported.
-  	
+
 Eg. 
   	addnumericarray /home/bob/test.csv 
   	addnumericarray /home/bob/*.csv 
 
 ==addcharacterarray  filename==
 Add a given text file as a string array. Wildcards are supported.
-  	
+
 Eg.
   	addcharacterarray /home/bob/test.txt 
   	addcharacterarray /home/bob/*.txt 
 
 ==rename [to] [from]==
 Rename a file on disk. 
-  
+
 Eg.
     rename test.bas test.bak
 
 ==delete [file]==
 Delete a file from the disk. CPM style Wildcards are supported 
-  
+
 Eg.
     delete test.bas
     delete *.bak
@@ -100,7 +100,7 @@ Eg.
 
 ==undelete [file]==
 Undelete a file from the disk. CPM style Wildcards are supported 
-   
+
 Eg.
     undelete test.bas
     undelete *.bak
@@ -113,13 +113,13 @@ Attributes are
    *A (Archive)
    *R (Read only)
 Multiple seperate attributes are supported
-   
+
 Eg.
      attrib fred.bas +S +A -R	
 
 ==cat [wildcard|all]==
 Output a catalog of the loaded disk at the time the command is executed. Optional wildcards. using ALL as the parameter will output deleted files as well. 
-  
+
 Eg. 
     cat
     cat *.bas
