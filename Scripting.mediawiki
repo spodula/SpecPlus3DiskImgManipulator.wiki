@@ -24,7 +24,7 @@ Details where and when the script will stop. Used to allow or disallow errors fr
 * stop - stop the script here. pretty useless
 * stop on error- The script will stop if any errors occur
 * stop never- The script will continue even if errors occur
-   
+
 ==newdisk [x]==
 Create a new disk to manipulate X is the disk type.
 Currently valid values: 
@@ -139,4 +139,3 @@ example output:
 
 ==show==
 When this script is complete, show the main form rather than closing. Can be put anywhere in the script but if a given script errors before it reaches this command, it will not be executed, so may be best to put this at the start of the script.
-  
