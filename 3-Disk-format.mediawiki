@@ -47,7 +47,7 @@ These dirents are stored in the directory block.
 * 00    Status
 * 01-08 filename
 * 09-0B Extension 
-* 0C    Lower 4 bits are the lower 5 bits of the extent number
+* 0C    Lower 4 bits are the lower 4 bits of the extent number
 * 0D    Number of bytes in the last used 128 byte record where 0=128)
 * 0E    Lower 5 bits are the upper bits of the extent number
 * 0F    Number of 128 byte records used in the last logical extent. All previous extents are considered to be full.  
