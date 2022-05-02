@@ -31,7 +31,10 @@ There are two types, Normal and Extended
 * 34-FF For each track, one byte representing MSB of track size,  Eg, of the track length is 4864  (0x1300 = 9 sectors of 512 bytes + 256 bytes for the track header) then the byte would be 13
 
 ==Track data==
-From $100 onwards is the track data
+From $100 onwards is the track data. 
+Note that some images don't put blank tracks in the file (I don't know if this only applies to Extended disks)
+In this case, any emulator should probably treat those tracks as unformatted, OR if they are in all other ways
+a valid CPM disk, a track with 9 sectors of 512 bytes filled with the default filler byte. 
 
 For each track:
 * 00-0b "Track Info\r\n"
