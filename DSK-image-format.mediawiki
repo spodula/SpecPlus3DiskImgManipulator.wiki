@@ -99,7 +99,7 @@ this is just a stream of data for each sector in the same order and with the sam
 
  00000000  4d 56 20 2d 20 43 50 43  45 4d 55 20 44 69 73 6b  |MV - CPCEMU Disk|
  00000010  2d 46 69 6c 65 0d 0a                              |-File..|
-   00-16: "EXTENDED CPC DSK File\r\n"
+   00-16: "MV - CPCEMU Disk-File\r\n"
 
  00000017  44  69 73 6b 2d 49 6e 66 6f 0d 0a                 |Disk-Info..|
    17-21: "Disk-Info\r\n"
