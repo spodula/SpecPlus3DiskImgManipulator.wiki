@@ -10,7 +10,7 @@ There is both a basic and extended format of disks. Extended format can be used 
 ==Disk information block==
 The first 256 bytes are the "disk information block".
 There are two types, Normal and Extended
-  
+
 ===Normal===
 * 00-16 "MV - CPCEMU Disk-File\r\n"''
 * 17-21 "Disk-Info\r\n"'
@@ -19,7 +19,7 @@ There are two types, Normal and Extended
 * 31    Number of sides'
 * 32-33 Track size '
 * 34-FF Unused'
-  	
+
 ===Extended===
 
 * 00-16 "EXTENDED CPC DSK File\r\n"
