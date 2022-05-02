@@ -55,7 +55,10 @@ There are 8 bytes per record
 * 03    Sector size  (Equivalent to "N" parameter in the 765 FDC) should be the same as #14 above
 * 04    FDC status register 1 after reading
 * 05    FDC status register 2 after reading
-* 06-07 Actual data length of the sector in bytes
+* 06-07 Actual data length of the sector in bytes (EXTENDED only), 00 otherwise [1]
+
+[1] Note, bytes 6 and 7 this is used for some forms of copy protection where the written sector is smaller than the requested sector.  These copy protection methods rely on the FDC returning an error, so they may request a sector of 512 bytes, but the actual data on the disk is only (Say) 200 bytes. 
+The sector still has (Sector+03) bytes reserved in the file, but any emulator should only return (Sector+6/7) bytes before reporting an FDC error to the disk (Preferably the ones stored in +04/05)
 
 At the next $100 boundary, the actual data starts.
 
@@ -139,9 +142,6 @@ From here on, we have 8 bytes for each sector.  There are 9 sectors in this exam
            Sector+05: uPD765 status register 2 after reading: 00
            Sector+06: Actual data length: LSB - EXTENDED DISKS ONLY, BLANK HERE **
            Sector+07: Actual data length: MSB - EXTENDED DISKS ONLY, BLANK HERE **
-
-** Note, this is used for some forms of copy protection where the written sector is smaller than the requested sector.  These copy protection methods rely on the FDC returning an error, so they may request a sector of 512 bytes, but the actual data on the disk is only (Say) 200 bytes. 
-The sector still has (Sector+03) bytes reserved in the file, but any emulator should only return (Sector+6/7) bytes before reporting an FDC error to the disk (Preferably the ones stored in +04/05)
 
 
  00000120  00 00 02 02 00 00 00 00  T:0 S:0 ID:2 sz:512 sr1:0 sr2:0 unused unused
