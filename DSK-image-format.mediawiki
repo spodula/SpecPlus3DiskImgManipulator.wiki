@@ -1,18 +1,18 @@
-# DSK image format.
+=DSK image format=
 
 The DSK image format is originally created for Amstrad CPC disks. As spectrum +3 disks are just a special case of these, this is also the defacto format for these disks as well. 
 
-## Links:
+==Links==
 
-`https://www.cpcwiki.eu/index.php/Format:DSK_disk_image_file_format` 
+https://www.cpcwiki.eu/index.php/Format:DSK_disk_image_file_format
 
-## Format:
+==Format==
 There is both a basic and extended format of disks. Extended format can be used for variable sector sizes and uPD765 status register results, so is the preferred version for copy protected disks. 
 
 The first 256 bytes are the "disk information block".
 There are two types, Normal and Extended
   
-### Normal:
+===Normal===
 * 00-16 "MV - CPCEMU Disk-File\r\n"''
 * 17-21 "Disk-Info\r\n"'
 * 22-2f Name of the creator'
@@ -21,7 +21,7 @@ There are two types, Normal and Extended
 * 32-33 Track size '
 * 34-FF Unused'
   	
-### Extended:
+===Extended===
 
 * 00-16 "EXTENDED CPC DSK File\r\n"
 * 17-21 "Disk-Info\r\n"'
@@ -31,7 +31,7 @@ There are two types, Normal and Extended
 * 32-33 Not used'
 * 34-FF For each track, one byte representing MSB of track size,  Eg, of the track length is 4864  (0x1300 = 9 sectors of 512 bytes + 256 bytes for the track header) then the byte would be 13
 
-### From $100 onwards is the track data:
+==From $100 onwards is the track data==
 	For each track:
 	00-0b "Track Info\r\n"
 	0c-0f unused
@@ -60,7 +60,7 @@ At the next $100 boundary, the actual data starts.
   this is just a stream of data for each sector in the same order and with the same size as the data above. 
 
 
-## Example
+==Example==
 
  00000000  4d 56 20 2d 20 43 50 43  45 4d 55 20 44 69 73 6b  |MV - CPCEMU Disk|
  00000010  2d 46 69 6c 65 0d 0a 44  69 73 6b 2d 49 6e 66 6f  |-File..Disk-Info|
@@ -87,8 +87,8 @@ At the next $100 boundary, the actual data starts.
  00000200  e5 e5 e5 e5 e5 e5 e5 e5  e5 e5 e5 e5 e5 e5 e5 e5  |................|
  ...
 
-## Breakdown:
-###AMS header: ($00-$FF)
+==Breakdown==
+===AMS header: ($00-$FF)===
 
  00000000  4d 56 20 2d 20 43 50 43  45 4d 55 20 44 69 73 6b  |MV - CPCEMU Disk|
  00000010  2d 46 69 6c 65 0d 0a                              |-File..|
@@ -111,7 +111,7 @@ At the next $100 boundary, the actual data starts.
  000000F0  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
     $34-$ff blank (unused in normal disks)
 
-###First track - Track header ($100-$200)
+===First track - Track header ($100-$200)===
 
  00000100  54 72 61 63 6b 2d 49 6e  66 6f 0d 0a              |Track-Info..|
    Track: 00-0b: "Track-Info\r\n"
