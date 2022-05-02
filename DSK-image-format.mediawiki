@@ -127,7 +127,7 @@ this is just a stream of data for each sector in the same order and with the sam
       track: 16: Gap#3length = 4E
       track: 17: Filler byte E5
 
- From here on, we have 8 bytes for each sector.  There are 9 sectors in this example:
+From here on, we have 8 bytes for each sector.  There are 9 sectors in this example:
 
  00000118  00 00 01 02 00 00 00 00
    Sector descriptor 1:
@@ -137,8 +137,12 @@ this is just a stream of data for each sector in the same order and with the sam
            Sector+03: Sector size shift(1=256, 2=512, 3=1024 ect): 02=512
            Sector+04: uPD765 status register 1 after reading: 00
            Sector+05: uPD765 status register 2 after reading: 00
-           Sector+06: Actual data length: LSB - EXTENDED DISKS ONLY, BLANK HERE
-           Sector+07: Actual data length: MSB - EXTENDED DISKS ONLY, BLANK HERE
+           Sector+06: Actual data length: LSB - EXTENDED DISKS ONLY, BLANK HERE **
+           Sector+07: Actual data length: MSB - EXTENDED DISKS ONLY, BLANK HERE **
+
+** Note, this is used for some forms of copy protection where the written sector is smaller than the requested sector.  These copy protection methods rely on the FDC returning an error, so they may request a sector of 512 bytes, but the actual data on the disk is only (Say) 200 bytes. 
+The sector still has (Sector+03) bytes reserved in the file, but any emulator should only return (Sector+6/7) bytes before reporting an FDC error to the disk (Preferably the ones stored in +04/05)
+
 
  00000120  00 00 02 02 00 00 00 00  T:0 S:0 ID:2 sz:512 sr1:0 sr2:0 unused unused
  00000128  00 00 03 02 00 00 00 00  T:0 S:0 ID:3 sz:512 sr1:0 sr2:0 unused unused 
