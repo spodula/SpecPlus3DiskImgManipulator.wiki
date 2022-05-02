@@ -1,14 +1,13 @@
-=DSK image format=
-
 The DSK image format is originally created for Amstrad CPC disks. As spectrum +3 disks are just a special case of these, this is also the defacto format for these disks as well. 
 
-==Links==
+=Links=
 
 https://www.cpcwiki.eu/index.php/Format:DSK_disk_image_file_format
 
-==Format==
+=Format=
 There is both a basic and extended format of disks. Extended format can be used for variable sector sizes and uPD765 status register results, so is the preferred version for copy protected disks. 
 
+==Disk information block==
 The first 256 bytes are the "disk information block".
 There are two types, Normal and Extended
   
