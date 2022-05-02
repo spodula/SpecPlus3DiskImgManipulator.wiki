@@ -30,17 +30,19 @@ There are two types, Normal and Extended
 * 32-33 Not used'
 * 34-FF For each track, one byte representing MSB of track size,  Eg, of the track length is 4864  (0x1300 = 9 sectors of 512 bytes + 256 bytes for the track header) then the byte would be 13
 
-==From $100 onwards is the track data==
-	For each track:
-	00-0b "Track Info\r\n"
-	0c-0f unused
-	10    Track number
-	11    Side number
-	12-13 unused
-	14    Sector size (1=256, 2=512, 3=1024 ect) 
-	15    Number of sectors 
-	16    Gap#3 length
-	17    Filler byte
+==Track data==
+From $100 onwards is the track data
+
+For each track:
+* 00-0b "Track Info\r\n"
+* 0c-0f unused
+* 10    Track number
+* 11    Side number
+* 12-13 unused
+* 14    Sector size (1=256, 2=512, 3=1024 ect) 
+* 15    Number of sectors 
+* 16    Gap#3 length
+* 17    Filler byte
 
 Next from 18 onward of the track info, is the sector list information.
 Note that the sectors in the file are not necessarily consecutive (Indeed i have found they are mostly interleaved)  
