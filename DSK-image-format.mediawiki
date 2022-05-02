@@ -58,8 +58,8 @@ There are 8 bytes per record
 * 06-07 Actual data length of the sector in bytes
 
 At the next $100 boundary, the actual data starts.
-  this is just a stream of data for each sector in the same order and with the same size as the data above. 
 
+this is just a stream of data for each sector in the same order and with the same size as the data above. 
 
 ==Example==
 
